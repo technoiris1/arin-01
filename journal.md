@@ -12,3 +12,7 @@ now for the communication- I saw everywhere that usually transmitters and receiv
 So now the todo looks like- design a proper body and print it. get parts which i dont have like brushless motor, esc and servos, then make the electronics system.
 
 over'n'out
+
+## entry 2
+alrighty so i have started working kinda, my exams end in 3 days and i'll lockin completely after that. I want this thing to be airborne by march 15th.
+So for the controller/transmitter- we're using a pi pico and nrf module based platform with 2 dual axis joysticks. I'll most probably used a prototype board and then 3d print a case for it once we settle with it. rest everything is sorted- we're using a brushless motor, an esc, 4 sg90's and a 3s lipo battery. There will be another pi pico in the plane with another nrf module which will handle the communication aspect.
