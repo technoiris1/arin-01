@@ -1,5 +1,7 @@
 ARIN-01
+<br>
 This is my attempt at making a 3D printed RC plane.
+<br>
 -manan
 
 ## entry 1
